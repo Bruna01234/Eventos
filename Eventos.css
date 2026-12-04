@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F4ECDF;
+    color: #17231F;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #17231F;
+    color: #F4ECDF;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    letter-spacing: -2px;
+    color: #F4ECDF;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #F4ECDF;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #E84D39;
+}
+
+/* APRESENTAÇÃO */
+
+.apresentacao {
+    padding: 90px 8%;
+    text-align: center;
+    background-color: #F4ECDF;
+}
+
+.apresentacao h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    color: #17231F;
+    margin-bottom: 30px;
+}
+
+.apresentacao p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.9;
+    color: #555B54;
+}
+
+/* GALERIA */
+
+.galeria {
+    padding: 60px 8%;
+    background-color: #E9DFD1;
+}
+
+.galeria h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 35px;
+    color: #17231F;
+}
+
+.galeria h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 5px;
+    background-color: #E84D39;
+    margin-top: 12px;
+    border-radius: 10px;
+}
+
+.imagens {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.imagens img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.4s, filter 0.4s;
+}
+
+.imagens img:hover {
+    transform: scale(1.02);
+    filter: brightness(0.9);
+}
+
+.imagem-destaque {
+    grid-column: span 2;
+    height: 420px !important;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #17231F;
+    color: #F4ECDF;
+    text-align: center;
+    padding: 30px;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .apresentacao {
+        padding: 60px 6%;
+    }
+
+    .apresentacao h1 {
+        font-size: 42px;
+    }
+
+    .apresentacao p {
+        font-size: 16px;
+    }
+
+    .galeria {
+        padding: 45px 6%;
+    }
+
+    .galeria h2 {
+        font-size: 32px;
+    }
+
+    .imagens {
+        grid-template-columns: 1fr;
+    }
+
+    .imagem-destaque {
+        grid-column: span 1;
+        height: 280px !important;
+    }
+
+    .imagens img {
+        height: 280px;
+    }
+}
